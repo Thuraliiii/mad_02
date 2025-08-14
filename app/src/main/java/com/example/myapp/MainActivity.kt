@@ -13,6 +13,7 @@ class MainActivity : AppCompatActivity() {
         ///2222
 //pppp
         //punsara
+        //punsara 2
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
