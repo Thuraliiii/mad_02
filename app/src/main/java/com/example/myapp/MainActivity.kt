@@ -19,6 +19,7 @@ class MainActivity : AppCompatActivity() {
         //l
         //new2
         //90
+        //new4
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
